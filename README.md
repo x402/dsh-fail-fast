@@ -73,7 +73,7 @@ DSH 会在有新版本时提示并支持一键更新。
 - **固定版本 / 预览提交**：在安装框粘贴 `https://github.com/x402/dsh-fail-fast#<tag 或 commit>`。GitHub 地址安装需要本机有 git 且能访问 GitHub；这种方式 DSH 不检查更新，升级需要先卸载再重装。
 - **本地开发**：clone 仓库后把 checkout 作为 bundle 安装（`link:` 或绝对路径），见 [AGENTS.md](AGENTS.md)。
 
-插件在 `package.json` 中声明兼容 DSH `>=0.2.0-rc.2 <0.3.0`。国内网络下可在安装对话框里选择自定义 registry 镜像。
+插件在 `package.json` 中声明兼容 DSH `^0.2.0-rc.2 || ^0.3.0-rc.2`（覆盖 0.2、0.3 两条 minor 线，不包含 0.4 预发布）。国内网络下可在安装对话框里选择自定义 registry 镜像。
 
 已安装的 profile 可以用 `plugin_manager` 的 `list_plugins` / `list_bundles` 确认 `fail-fast` 已启用。
 

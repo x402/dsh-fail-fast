@@ -119,7 +119,8 @@ DSH reports newer versions and updates the plugin in place.
 - **Local development** — clone the repository and install the checkout as a bundle
   (`link:` or an absolute path); see [AGENTS.md](AGENTS.md).
 
-The `package.json` declares DSH compatibility `>=0.2.0-rc.2 <0.3.0`. Behind a slow
+The `package.json` declares DSH compatibility `^0.2.0-rc.2 || ^0.3.0-rc.2`
+(the 0.2 and 0.3 minor lines; 0.4 prereleases are not included). Behind a slow
 network, pick a custom registry mirror in the install dialog.
 
 `plugin_manager` `list_plugins` / `list_bundles` confirm the `fail-fast` row is

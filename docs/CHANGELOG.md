@@ -7,8 +7,15 @@ this package adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-16
+
 ### Added
 
+- DSH 0.3 support: verified live on DSH 0.3.0-rc.2. A single batch with a failing
+  `read` followed by a `write` skipped the write with `FailFastSkippedError` /
+  `SKIPPED_AFTER_FAILURE` and left no file behind. `engines.dsh` is now
+  `^0.2.0-rc.2 || ^0.3.0-rc.2`, covering the 0.2 and 0.3 lines while excluding 0.4
+  prereleases.
 - Repository icon shown at the top of both READMEs: `docs/assets/icon.svg`, the
   existing vector source. The 180×180 raster export `docs/assets/icon-180.png` is
   kept for the plugin-list storefront tile, whose `icon:` field only accepts
